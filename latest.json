@@ -1,7 +1,7 @@
 {
-  "version": "1.4.2",
-  "download_url": "https://github.com/elfmawang/checknote-releases/releases/download/v1.4.2/CheckNote.exe",
-  "sha256": "DCC64BE6DC6387B18009BFFC771C8F20C69F3CEA2C48DF3681446EA273029190",
-  "size": 47663534,
-  "notes": "바탕화면 모드에서 메모 크기를 조절할 때 내용과 버튼이 잘리거나 일부 영역이 투명해지는 문제를 수정했습니다. 속성·배경색·글자색·보관 메뉴가 작은 메모창 밖에서도 정상 표시되도록 개선했습니다."
+  "version": "1.5.0",
+  "download_url": "https://github.com/elfmawang/checknote-releases/releases/download/v1.5.0/CheckNote.exe",
+  "sha256": "CA6E6EF16C647053DFFC49273A3646047FE2BFBF93A3837878B53A6253C49EF6",
+  "size": 47664264,
+  "notes": "하위 항목이 있는 상위 체크항목에서 Enter를 누르면 바로 아래에 한 단계 들여쓴 하위 항목을 추가하고 커서를 이동합니다. 접혀 있는 하위 목록은 자동으로 펼쳐집니다. 기존 항목의 순서·내용·연결과 완료 목록의 Enter 동작은 유지됩니다."
 }
