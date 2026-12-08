@@ -1,7 +1,7 @@
 {
-  "version": "1.4.1",
-  "download_url": "https://github.com/elfmawang/checknote-releases/releases/download/v1.4.1/CheckNote.exe",
-  "sha256": "9DF171D32BA6593193548160800DC9F222CD29F0E9A5E21822BCA72BE1B7E725",
-  "size": 50463772,
-  "notes": "동기화 데이터에 메모가 빠져 있어도 정상 메모를 삭제하지 않도록 수정했습니다. 동기화 직전의 최신 입력과 아직 업로드되지 않은 변경사항을 보호하고, 누락된 활성 메모는 다시 업로드하도록 개선했습니다. 휴지통으로 이동한 메모의 삭제는 정상 반영됩니다."
+  "version": "1.4.2",
+  "download_url": "https://github.com/elfmawang/checknote-releases/releases/download/v1.4.2/CheckNote.exe",
+  "sha256": "DCC64BE6DC6387B18009BFFC771C8F20C69F3CEA2C48DF3681446EA273029190",
+  "size": 47663534,
+  "notes": "바탕화면 모드에서 메모 크기를 조절할 때 내용과 버튼이 잘리거나 일부 영역이 투명해지는 문제를 수정했습니다. 속성·배경색·글자색·보관 메뉴가 작은 메모창 밖에서도 정상 표시되도록 개선했습니다."
 }
